@@ -1,0 +1,55 @@
+.o_c404 {
+    min-height: 65vh;
+
+    .o_c404_code {
+        font-size: 11rem;
+        font-weight: 800;
+        line-height: 1;
+        gap: .08em;
+    }
+
+    .o_c404_lens {
+        position: relative;
+        z-index: 1;
+        width: .9em;
+        height: .9em;
+        overflow: visible;
+        animation: o_c404_search 7s ease-in-out infinite;
+    }
+
+    .o_c404_eyes {
+        animation: o_c404_look 7s ease-in-out infinite;
+    }
+
+    .o_c404_eye {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: o_c404_blink 3.4s infinite;
+    }
+}
+
+// The lens leaves its place, inspects each "4", then returns
+@keyframes o_c404_search {
+    0%, 12%, 88%, 100% { transform: translate(0, 0) rotate(0deg); }
+    28%, 40% { transform: translate(-70%, -8%) rotate(-14deg); }
+    62%, 74% { transform: translate(70%, 6%) rotate(12deg); }
+}
+
+@keyframes o_c404_look {
+    0%, 12%, 88%, 100% { transform: translateX(0); }
+    22%, 42% { transform: translateX(-8px); }
+    56%, 76% { transform: translateX(8px); }
+}
+
+@keyframes o_c404_blink {
+    0%, 92%, 100% { transform: scaleY(1); }
+    95% { transform: scaleY(.1); }
+}
+
+@media (max-width: 575.98px) {
+    .o_c404 .o_c404_code { font-size: 6rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_c404 * { animation: none !important; }
+}
