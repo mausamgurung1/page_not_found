@@ -1,6 +1,6 @@
 {
     'name': '404 Page Not Found',
-    'version': '19.0.1.0.0',
+    'version': '20.0.1.0.0',
     'author': 'Mausam',
     'category': 'Website',
     'summary': 'Animated "page not found" screen',
