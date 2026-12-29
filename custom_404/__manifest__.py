@@ -1,16 +1,16 @@
 {
-    'name': 'Page 404 Page',
-    'version': '18.0.1.1.0',
+    'name': 'Animated 404 Page',
+    'version': '19.0.1.0.0',
+    'author': 'Mausam',
     'category': 'Website',
     'summary': 'Animated "page not found" screen',
     'depends': ['web', 'http_routing'],
     'data': ['views/error_404_templates.xml'],
-    'author':'Mausam Gurung',
     'assets': {
-        'web.assets_frontend': ['page_not_found/static/src/scss/error_404.scss'],
+        'web.assets_frontend': ['custom_404/static/src/scss/error_404.scss'],
         'web.assets_backend': [
-            'page_not_found/static/src/scss/error_404.scss',
-            'page_not_found/static/src/backend/*',
+            'custom_404/static/src/scss/error_404.scss',
+            'custom_404/static/src/backend/*',
         ],
     },
     'installable': True,

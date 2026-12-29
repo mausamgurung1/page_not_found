@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
-    <!-- Only the stock content block is replaced. The <t t-out="0"/> before it
-         stays, so Website editors still get the "Create Page" banner. -->
+    <!-- Only the stock content block is replaced. -->
     <template id="http_404" inherit_id="http_routing.404" priority="99">
         <xpath expr="//div[@id='wrap']/div[hasclass('oe_structure')]" position="replace">
             <div class="o_c404 container d-flex flex-column align-items-center justify-content-center text-center py-5">

@@ -14,6 +14,7 @@ class Custom404Action(Action):
         try:
             return super().load(action_id, context=context)
         except MissingActionError as exc:
+            # Open the animated page instead of the "Missing Action" dialog
             _logger.info("404: %s", exc)
             action = {
                 'type': 'ir.actions.client',
@@ -21,5 +22,5 @@ class Custom404Action(Action):
                 'name': _('Page not found'),
             }
             if isinstance(action_id, str) and not action_id.isdigit():
-                action['path'] = action_id 
+                action['path'] = action_id  # keep the typed URL in the address bar
             return action
